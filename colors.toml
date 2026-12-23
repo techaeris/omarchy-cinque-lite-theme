@@ -15,8 +15,6 @@ mode = "dark"
 
 # Core Accents & Surfaces
 accent = "#e11d2e"
-accent_secondary = "#d90429"
-cursor = "#e11d2e"
 selection = "#2a2c32"
 selection_background = "#2a2c32"
 selection_foreground = "#faf9f6"
@@ -28,7 +26,6 @@ splash_foreground = "#f2f0ec"
 
 # Backgrounds (Obsidian Carbon, Deep Exposed Carbon & Matte Carbon)
 background = "#0b0b0d"
-dark_surface = "#09090b"
 dark_background = "#09090b"
 darker_background = "#060608"
 lighter_background = "#141418"
