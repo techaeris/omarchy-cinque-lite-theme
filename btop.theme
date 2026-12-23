@@ -1,0 +1,88 @@
+# Omarchy Cinque - DHH Edition — btop Telemetry Theme
+# OLED-friendly Obsidian Carbon (#0B0B0D / #141418), Graphite (#2A2C32) frames,
+# Pearl White (#F2F0EC) titles, and Brushed Titanium (#8E9299) -> Pearl (#F2F0EC)
+# -> Rosso Cinque (#D90429 / #E11D2E) telemetry gradients.
+
+# Main background (OLED Obsidian Carbon)
+theme[main_bg]="#0B0B0D"
+
+# Main text color (Pearl White)
+theme[main_fg]="#F2F0EC"
+
+# Title color for boxes (Pearl White)
+theme[title]="#F2F0EC"
+
+# Highlight color for keyboard shortcuts (Rosso Cinque)
+theme[hi_fg]="#D90429"
+
+# Background color of selected item in processes box (Graphite)
+theme[selected_bg]="#2A2C32"
+
+# Foreground color of selected item in processes box (Pearl White)
+theme[selected_fg]="#F2F0EC"
+
+# Color of inactive/disabled text (Brushed Titanium)
+theme[inactive_fg]="#8E9299"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#F2F0EC"
+
+# Background color of the percentage meters (Matte Obsidian Carbon)
+theme[meter_bg]="#141418"
+
+# Misc colors for processes box including mini cpu graphs and details text
+theme[proc_misc]="#E11D2E"
+
+# CPU, Memory/Disk, Network, Proc box outline colors (Graphite)
+theme[cpu_box]="#2A2C32"
+theme[mem_box]="#2A2C32"
+theme[net_box]="#2A2C32"
+theme[proc_box]="#2A2C32"
+
+# Box divider line and small boxes line color (Graphite)
+theme[div_line]="#2A2C32"
+
+# Temperature / GPU thermal graph colors (Titanium -> Pearl -> Rosso Cinque)
+theme[temp_start]="#8E9299"
+theme[temp_mid]="#F2F0EC"
+theme[temp_end]="#E11D2E"
+
+# CPU / GPU utilization graph colors (Titanium -> Pearl -> Rosso Cinque)
+theme[cpu_start]="#8E9299"
+theme[cpu_mid]="#F2F0EC"
+theme[cpu_end]="#D90429"
+
+# Mem/Disk free meter (Graphite -> Brushed Titanium -> Pearl White)
+theme[free_start]="#2A2C32"
+theme[free_mid]="#8E9299"
+theme[free_end]="#F2F0EC"
+
+# Mem/Disk cached meter (Brushed Titanium -> Pearl White -> Rosso Cinque)
+theme[cached_start]="#8E9299"
+theme[cached_mid]="#F2F0EC"
+theme[cached_end]="#D90429"
+
+# Mem/Disk available meter (Brushed Titanium -> Pearl White -> Rosso Cinque)
+theme[available_start]="#8E9299"
+theme[available_mid]="#F2F0EC"
+theme[available_end]="#D90429"
+
+# Mem/Disk used meter (Brushed Titanium -> Pearl White -> Rosso Cinque)
+theme[used_start]="#8E9299"
+theme[used_mid]="#F2F0EC"
+theme[used_end]="#E11D2E"
+
+# Download graph colors (Brushed Titanium -> Pearl White -> Rosso Cinque)
+theme[download_start]="#8E9299"
+theme[download_mid]="#F2F0EC"
+theme[download_end]="#D90429"
+
+# Upload graph colors (Brushed Titanium -> Pearl White -> Rosso Cinque)
+theme[upload_start]="#8E9299"
+theme[upload_mid]="#F2F0EC"
+theme[upload_end]="#E11D2E"
+
+# Process box color gradient (Brushed Titanium -> Pearl White -> Rosso Cinque)
+theme[process_start]="#8E9299"
+theme[process_mid]="#F2F0EC"
+theme[process_end]="#D90429"

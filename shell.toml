@@ -1,0 +1,128 @@
+# Omarchy Cinque - DHH Edition — Omarchy 4.6 Shell Theme
+# Pagani Zonda Cinque palette: Obsidian Carbon (#0b0b0d), Deep Carbon (#09090b),
+# Matte Carbon (#141418) bars & cards, Dark Graphite (#2a2c32) selection & bezels,
+# Warm Pearl White (#f2f0ec) typography, Brushed Titanium (#8e9299) secondary,
+# and razor-sharp Rosso Cinque (#e11d2e / #d90429) active highlights.
+
+[bar]
+background       = "#141418"
+background-alpha = 0.96
+text             = "#f2f0ec"
+active           = "#e11d2e"
+scale-with-font  = true
+size-horizontal  = 26
+size-vertical    = 28
+
+[hyprland]
+active-border            = "rgba(e11d2eff) rgba(2a2c32cc) rgba(f2f0ecdd) 45deg"
+active-border-foreground = "rgba(e11d2ee6) rgba(f2f0eccc) 45deg"
+
+[controls]
+normal-color        = "#f2f0ec"
+normal-fill-alpha   = 0.04
+normal-border       = "#2a2c32"
+normal-border-width = 1
+normal-border-alpha = 0.85
+
+hover-cursor-color        = "#faf9f6"
+hover-cursor-fill-alpha   = 0.09
+hover-cursor-border       = "#e11d2e"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.72
+
+focus-color        = "#e11d2e"
+focus-fill-alpha   = 0.12
+focus-border       = "#e11d2e"
+focus-border-width = 1
+focus-border-alpha = 0.86
+
+selected-color        = "#2a2c32"
+selected-fill-alpha   = 0.90
+selected-border       = "#e11d2e"
+selected-border-width = 1
+selected-border-alpha = 0.88
+
+pressed-fill-alpha   = 0.24
+selection-fill-alpha = 0.45
+
+[popups]
+background       = "#141418"
+background-alpha = 0.97
+text             = "#f2f0ec"
+border           = "hyprland.active-border"
+border-alpha     = 0.92
+
+[tooltip]
+background       = "#09090b"
+background-alpha = 0.98
+text             = "#faf9f6"
+border           = "hyprland.active-border-foreground"
+border-alpha     = 0.88
+
+[notifications]
+background       = "#141418"
+background-alpha = 0.97
+text             = "#f2f0ec"
+border           = "hyprland.active-border"
+border-alpha     = 0.90
+countdown        = "#e11d2e"
+
+[launcher]
+background                = "#0b0b0d"
+background-alpha          = 0.96
+text                      = "#f2f0ec"
+border                    = "hyprland.active-border"
+border-alpha              = 0.92
+scrim                     = "#09090b"
+scrim-alpha               = 0.76
+selected-background       = "#2a2c32"
+selected-background-alpha = 0.92
+selected-text             = "#faf9f6"
+selected-border           = "#e11d2e"
+selected-border-alpha     = 0.88
+
+[menu]
+background                = "#141418"
+background-alpha          = 0.97
+text                      = "#f2f0ec"
+border                    = "hyprland.active-border-foreground"
+border-alpha              = 0.90
+scrim                     = "#09090b"
+scrim-alpha               = 0.76
+selected-background       = "#2a2c32"
+selected-background-alpha = 0.92
+selected-text             = "#faf9f6"
+selected-border           = "#e11d2e"
+selected-border-alpha     = 0.86
+
+[polkit]
+background       = "#141418"
+background-alpha = 0.98
+text             = "#f2f0ec"
+text-error       = "#ff4d5e"
+border           = "hyprland.active-border"
+border-error     = "#d90429"
+border-alpha     = 0.92
+scrim            = "#09090b"
+scrim-alpha      = 0.80
+accent           = "#e11d2e"
+
+[lock]
+background       = "#09090b"
+background-alpha = 0.92
+text             = "#faf9f6"
+placeholder      = "#8e9299"
+text-error       = "#ff4d5e"
+border           = "rgba(f2f0eccc) rgba(2a2c32cc) rgba(e11d2eff) 45deg"
+border-active    = "rgba(e11d2eff) rgba(d90429ff) 45deg"
+border-error     = "#ff4d5e"
+border-alpha     = 0.95
+selection        = "#e11d2e"
+selection-alpha  = 0.45
+
+[image-picker]
+text                    = "#f2f0ec"
+selected-border         = "#e11d2e"
+selected-border-alpha   = 0.96
+unselected-border       = "#2a2c32"
+unselected-border-alpha = 0.72

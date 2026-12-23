@@ -1,0 +1,79 @@
+# Omarchy Cinque - DHH Edition (`cinque`) — Omarchy 4.6+ Theme Palette
+# Inspired by the Pagani Zonda Cinque: exposed obsidian carbon fiber, warm pearl
+# white coachwork, brushed titanium hardware, and razor-sharp Rosso Cinque accents.
+#
+# Surfaces:   Obsidian Carbon (#0b0b0d), Deep Exposed Carbon (#09090b),
+#             Matte Carbon (#141418), Dark Graphite (#2a2c32)
+# Typography: Warm Pearl White (#f2f0ec), Pure Pearl (#faf9f6),
+#             Satin Pearl (#d8d5cf), Brushed Titanium (#8e9299)
+# Accents:    Rosso Cinque (#e11d2e / #d90429), Corsa Glow (#ff4d5e),
+#             Titanium Heat (#e66a3c), Pagani Brass (#d4a84f),
+#             Track Green (#5ea878), Machined Alloy (#7a8ea8),
+#             Heat-Tint Cyan (#6eaab5)
+
+mode = "dark"
+
+# Core Accents & Surfaces
+accent = "#e11d2e"
+accent_secondary = "#d90429"
+cursor = "#e11d2e"
+selection = "#2a2c32"
+selection_background = "#2a2c32"
+selection_foreground = "#faf9f6"
+muted = "#8e9299"
+
+# Boot Splash & Login Accents
+splash_accent = "#e11d2e"
+splash_foreground = "#f2f0ec"
+
+# Backgrounds (Obsidian Carbon, Deep Exposed Carbon & Matte Carbon)
+background = "#0b0b0d"
+dark_surface = "#09090b"
+dark_background = "#09090b"
+darker_background = "#060608"
+lighter_background = "#141418"
+
+# Foregrounds (Warm Pearl White, Pure Pearl & Brushed Titanium)
+foreground = "#f2f0ec"
+dark_foreground = "#8e9299"
+light_foreground = "#d8d5cf"
+bright_foreground = "#faf9f6"
+
+# Hyprland & Shell Active/Inactive Borders (Rosso Cinque -> Dark Graphite -> Warm Pearl White)
+hyprland_active_border = "rgba(e11d2eff) rgba(2a2c32cc) rgba(f2f0ecdd) 45deg"
+hyprland_inactive_border = "rgba(2a2c32aa)"
+
+# Semantic Colors (Verified Contrast on #0b0b0d)
+red = "#e11d2e"
+green = "#5ea878"
+yellow = "#d4a84f"
+orange = "#e66a3c"
+blue = "#7a8ea8"
+magenta = "#c25d73"
+cyan = "#6eaab5"
+brown = "#9c6254"
+
+bright_red = "#ff4d5e"
+bright_green = "#7cc795"
+bright_yellow = "#eac26b"
+bright_blue = "#9ab0cc"
+bright_magenta = "#df7f94"
+bright_cyan = "#8ec7d1"
+
+# Standard 16-Color ANSI Palette (Ghostty, Alacritty, Foot, Kitty, Neovim, Tern)
+color0 = "#0b0b0d"
+color1 = "#e11d2e"
+color2 = "#5ea878"
+color3 = "#d4a84f"
+color4 = "#7a8ea8"
+color5 = "#c25d73"
+color6 = "#6eaab5"
+color7 = "#f2f0ec"
+color8 = "#2a2c32"
+color9 = "#ff4d5e"
+color10 = "#7cc795"
+color11 = "#eac26b"
+color12 = "#9ab0cc"
+color13 = "#df7f94"
+color14 = "#8ec7d1"
+color15 = "#faf9f6"
